@@ -1,0 +1,24 @@
+# 依赖：本地安装即可，体积上百 MB，不上传
+node_modules/
+
+# 构建产物：由 npm run build 生成，不上传
+dist/
+
+# 本地环境变量与密钥：永远不要上传
+.env
+.env.*
+*.local
+
+# TypeScript 缓存
+*.tsbuildinfo
+
+# 编辑器与系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志
+npm-debug.log*
+yarn-error.log*
